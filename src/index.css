@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@theme {
+  --color-lux-pink-light: #fef7f8;
+  --color-lux-pink: #fbcbc9;
+  --color-lux-pink-dark: #d1808b;
+  --color-lux-green-light: #f2f6f3;
+  --color-lux-green: #a8c3af;
+  --color-lux-green-dark: #4e6f56;
+  --color-lux-gold: #c5a880;
+  --color-lux-gold-dark: #af8b24;
+  
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  
+  --animate-fade-in-up: fade-in-up 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-fade-in: fade-in 0.4s ease-out forwards;
+  --animate-scale-up: scale-up 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  --animate-float: float 6s ease-in-out infinite;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scale-up {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-lux-pink-light text-slate-800 font-sans antialiased overflow-x-hidden;
+    background-image: 
+      radial-gradient(at 0% 0%, var(--color-lux-pink-light) 0px, transparent 50%),
+      radial-gradient(at 100% 100%, var(--color-lux-green-light) 0px, transparent 50%);
+    background-attachment: fixed;
+  }
+
+  /* Custom luxury scrollbars */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--color-lux-pink-light);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-lux-green);
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-lux-green-dark);
+  }
+}
+
+/* Glassmorphism card utilities */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.glass-panel-pink {
+  background: rgba(254, 247, 248, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(251, 203, 201, 0.3);
+}
+
+.glass-panel-green {
+  background: rgba(242, 246, 243, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(168, 195, 175, 0.3);
+}
+
+/* Gold details */
+.gold-gradient {
+  background: linear-gradient(135deg, var(--color-lux-gold) 0%, var(--color-lux-gold-dark) 100%);
+}
+
+.gold-border-glow {
+  box-shadow: 0 0 15px rgba(197, 168, 128, 0.15);
+  border: 1px solid rgba(197, 168, 128, 0.3);
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <!-- Gradient from lux-pink (#fbcbc9) via white (#ffffff) to lux-green (#a8c3af) -->
+    <linearGradient id="logo-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fbcbc9" />
+      <stop offset="50%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#a8c3af" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Rounded circle background with gradient and subtle gold border -->
+  <circle cx="50" cy="50" r="46" fill="url(#logo-grad)" stroke="#c5a880" stroke-width="4" stroke-opacity="0.5" />
+  
+  <!-- Luxurious sparkles set in gold (#c5a880 and #af8b24) -->
+  <!-- Main Star -->
+  <path d="M 50,22 Q 50,50 22,50 Q 50,50 50,78 Q 50,50 78,50 Q 50,50 50,22 Z" fill="#c5a880" />
+  
+  <!-- Small Star Top Right -->
+  <path d="M 74,20 Q 74,28 66,28 Q 74,28 74,36 Q 74,28 82,28 Q 74,28 74,20 Z" fill="#af8b24" />
+  
+  <!-- Small Star Bottom Left -->
+  <path d="M 26,64 Q 26,72 18,72 Q 26,72 26,80 Q 26,72 34,72 Q 26,72 26,64 Z" fill="#af8b24" />
+</svg>
